@@ -1,0 +1,1 @@
+{"name":"finsight-data-pipeline","private":true,"version":"0.1.0","type":"module","scripts":{"pipeline":"node scripts/pipeline.mjs"}}
